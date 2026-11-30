@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-india-s-astrobase-raises--75m-to-build-s-1796005103",
+    "slug": "auto-india-s-astrobase-raises--75m-to-build-s-1796005103",
+    "title": "Mr. Informer Briefing: India\u2019s Astrobase raises $75M to build SpaceX-style reusable rockets",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "November 30, 2026 - 02:18",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech297535/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on India\u2019s Astrobase raises $75M to build SpaceX-style reusable rockets. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX&#x27;s Raptor.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>India\u2019s Astrobase raises $75M to build SpaceX-style reusable rockets</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>The pursuit of reusable rocket technology and advanced combustion cycles highlights the intensifying global race to lower the cost of space access. As startups around the world attempt to replicate the architectural successes of industry leaders like SpaceX, the commercial aerospace sector is seeing capital flow toward high-risk, high-reward launch infrastructure. Readers should note that achieving these capabilities represents a massive engineering leap, particularly for emerging market players aiming for independent orbital access within the decade.</p>\n\n    <h3>Technical context</h3>\n    <p>Astrobase is developing a rocket powered by an engine that utilizes the same combustion cycle as SpaceX&#x27;s Raptor, a design associated with high performance and efficiency in modern rocketry. The Bengaluru-based startup is directing this technology toward achieving its first orbital launch by the year 2029. By focusing on reusability and advanced combustion technology, the company aims to emulate the operational model established by SpaceX.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>Astrobase is a Bengaluru-based startup that has raised $75 million in funding.</li>\n      <li>The company plans to build reusable rockets similar in style to those of SpaceX.</li>\n      <li>Astrobase is targeting its first orbital launch for the year 2029.</li>\n      <li>The startup&#x27;s rocket will be powered by an engine that uses the same combustion cycle as SpaceX&#x27;s Raptor.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-trump-backed-crypto-token-takes-another-1795981218",
     "slug": "auto-trump-backed-crypto-token-takes-another-1795981218",
     "title": "Mr. Informer Briefing: Trump-backed crypto token takes another dive",

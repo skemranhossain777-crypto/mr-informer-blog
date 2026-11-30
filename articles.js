@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-after-15-months-with-grapheneos--i-won-t-1796042100",
+    "slug": "auto-after-15-months-with-grapheneos--i-won-t-1796042100",
+    "title": "Mr. Informer Briefing: After 15 months with GrapheneOS, I won't go back to stock Android",
+    "category": "Tech Pulse",
+    "readTime": "1 min read",
+    "date": "November 30, 2026 - 12:35",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech368186/1200/800",
+    "tags": [
+      "Tech Pulse",
+      "Spatial Computing",
+      "Wearables",
+      "AR/VR"
+    ],
+    "summary": "A Mr. Informer briefing summarizing Ars Technica's reporting on After 15 months with GrapheneOS, I won't go back to stock Android. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "Ars Technica",
+    "sourceUrl": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">It&#x27;s not for everyone, but GrapheneOS isn&#x27;t as much of a compromise as you might think.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>After 15 months with GrapheneOS, I won&#x27;t go back to stock Android</strong> \u2014 a detailed, automation-assisted summary of reporting from Ars Technica. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>Choosing alternative operating systems like GrapheneOS highlights the growing user interest in privacy-focused mobile alternatives to mainstream software. For readers, this perspective shows that moving away from default ecosystems involves fewer compromises than commonly assumed. It fits into a broader industry trend where advanced users seek greater control over their personal devices and data.</p>\n\n    <h3>Technical context</h3>\n    <p>GrapheneOS functions as an alternative operating system designed to run on specific mobile hardware as a replacement for stock Android. While the provided details do not specify its underlying architecture or protocols, it operates as a specialized software choice for mobile users. The operating system aims to balance security and usability without imposing excessive operational compromises on the user.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>The author decided to continue using GrapheneOS after a 15-month evaluation period.</li>\n      <li>The operating system does not require going back to stock Android.</li>\n      <li>Using GrapheneOS is described as less of a compromise than one might initially think.</li>\n      <li>The alternative operating system is noted as not being suitable for everyone.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Ars Technica \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-india-s-astrobase-raises--75m-to-build-s-1796005103",
     "slug": "auto-india-s-astrobase-raises--75m-to-build-s-1796005103",
     "title": "Mr. Informer Briefing: India\u2019s Astrobase raises $75M to build SpaceX-style reusable rockets",

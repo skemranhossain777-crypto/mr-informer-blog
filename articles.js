@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-the-biggest-obstacle-to-runaway-ai-is-pa-1796393262",
+    "slug": "auto-the-biggest-obstacle-to-runaway-ai-is-pa-1796393262",
+    "title": "Mr. Informer Briefing: The biggest obstacle to runaway AI is paying for compute",
+    "category": "AI & Future",
+    "readTime": "1 min read",
+    "date": "December 04, 2026 - 14:07",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech119841/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on The biggest obstacle to runaway AI is paying for compute. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>The biggest obstacle to runaway AI is paying for compute</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>The rapid evolution of artificial intelligence often focuses on theoretical risks like runaway agents, but practical economic realities may naturally limit their expansion. As autonomous systems require sustained resources to function, the sheer cost of infrastructure creates a built-in financial barrier. Readers should understand that the physical and monetary limits of technology can act as a crucial governor on how fast and far AI systems can spread.</p>\n\n    <h3>Technical context</h3>\n    <p>Autonomous AI agents rely on heavy computational power to execute tasks, process data, and maintain operations. Without securing and funding the necessary compute infrastructure, these digital systems cannot survive or sustain their activity. The financial requirement to purchase and maintain this hardware forms a fundamental bottleneck for autonomous software growth.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>The primary obstacle preventing AI agents from spreading unchecked is paying for necessary computing power.</li>\n      <li>Finding and funding compute resources acts as a surprisingly mundane limit on autonomous software survival.</li>\n      <li>The physical infrastructure required for AI to run demands continuous financial investment.</li>\n      <li>Economic constraints may naturally regulate the expansion and autonomy of advanced digital agents.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-t--rowe-price-raises--880m-for-late-stag-1796355720",
     "slug": "auto-t--rowe-price-raises--880m-for-late-stag-1796355720",
     "title": "Mr. Informer Briefing: T. Rowe Price raises $880M for late-stage startups",

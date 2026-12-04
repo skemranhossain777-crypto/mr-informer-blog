@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-tsmc-adds--100b-to-arizona-factory-becau-1796422452",
+    "slug": "auto-tsmc-adds--100b-to-arizona-factory-becau-1796422452",
+    "title": "Mr. Informer Briefing: TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "category": "Deep Dives",
+    "readTime": "2 min read",
+    "date": "December 04, 2026 - 22:14",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech827257/1200/800",
+    "tags": [
+      "Deep Dives",
+      "Quantum Computing",
+      "Hardware",
+      "Physics"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on TSMC adds $100B to Arizona factory because everyone is thirsty for chips. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">You want chips?</p>\n\n    <div class=\"article-quote-box\">\n      <p>\"TSMC is going to pour another $100 billion into its  new Arizona chip factory.\"</p>\n      <cite>\u2014 TechCrunch</cite>\n    </div>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>This massive financial commitment highlights the ongoing global demand for semiconductor manufacturing capacity and the strategic importance of expanding domestic chip production. As technology companies across industries rely heavily on advanced hardware to power their operations, investments of this scale reflect how critical these supply chains have become. Readers should take away that the foundational infrastructure powering modern technology is receiving unprecedented capital injections to keep pace with demand.</p>\n\n    <h3>Technical context</h3>\n    <p>The development centers on semiconductor fabrication facilities, commonly known as chip factories, which are complex industrial plants used to manufacture microchips. These facilities require immense capital to build and equip, involving advanced manufacturing processes to produce the silicon components that drive contemporary computing. By pouring additional funding into its Arizona site, the company is expanding its physical capacity to fabricate these essential hardware components on U.S. soil.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>TSMC is investing an additional $100 billion into its chip factory located in Arizona.</li>\n      <li>The massive funding increase is driven by overwhelmingly high demand for microchips.</li>\n      <li>The project represents a major financial expansion of domestic semiconductor manufacturing infrastructure.</li>\n      <li>The report highlights the intense global thirst for advanced chip production capabilities.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-the-biggest-obstacle-to-runaway-ai-is-pa-1796393262",
     "slug": "auto-the-biggest-obstacle-to-runaway-ai-is-pa-1796393262",
     "title": "Mr. Informer Briefing: The biggest obstacle to runaway AI is paying for compute",

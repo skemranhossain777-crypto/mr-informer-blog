@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-in-new-sec-filing--nvidia-faults-its-own-1796446982",
+    "slug": "auto-in-new-sec-filing--nvidia-faults-its-own-1796446982",
+    "title": "Mr. Informer Briefing: In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 05, 2026 - 05:03",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech239450/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on In new SEC filing, Nvidia faults its own bosses as Huang probe continues. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">Explaining why its quarterly report is late, the company pointed to a problem with the &quot;tone at the top.&quot;</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>When major technology companies experience administrative and reporting delays tied directly to executive leadership, it signals potential governance vulnerabilities that draw scrutiny from regulators and investors alike. As regulatory investigations involving key executives continue, corporate transparency and internal accountability become critical factors in maintaining market confidence. Readers should take away that administrative friction at the highest levels can have immediate consequences for a company&#x27;s mandatory public disclosures.</p>\n\n    <h3>Technical context</h3>\n    <p>Publicly traded companies are required to submit regular quarterly reports to the Securities and Exchange Commission within strict regulatory deadlines, utilizing established corporate governance frameworks to ensure compliance. When a company fails to meet these filing schedules, it must formally explain the delay through official SEC filings. In this case, the disclosure specifically highlights issues concerning internal leadership dynamics and organizational culture, which the company describes as a problem with the tone at the top.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>Nvidia has formally faulted its own bosses in a new SEC filing to explain why its quarterly report is late.</li>\n      <li>The company specifically pointed to a problem with the tone at the top as the underlying cause for the delay.</li>\n      <li>This administrative hurdle coincides with an ongoing probe involving CEO Huang.</li>\n      <li>The disclosure provides official insight into internal corporate friction during a period of regulatory scrutiny.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-tsmc-adds--100b-to-arizona-factory-becau-1796422452",
     "slug": "auto-tsmc-adds--100b-to-arizona-factory-becau-1796422452",
     "title": "Mr. Informer Briefing: TSMC adds $100B to Arizona factory because everyone is thirsty for chips",

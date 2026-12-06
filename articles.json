@@ -1,5 +1,33 @@
 [
   {
+    "id": "auto-ai-agents-explained-with-a-game-npc--bra-1796568626",
+    "slug": "auto-ai-agents-explained-with-a-game-npc--bra-1796568626",
+    "title": "Mr. Informer Briefing: AI agents explained with a game NPC: brain, tools and the loop",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 06, 2026 - 14:50",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech656769/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing DEV Community's reporting on AI agents explained with a game NPC: brain, tools and the loop. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "DEV Community",
+    "sourceUrl": "https://dev.to/aiskillsteam/ai-agents-explained-with-a-game-npc-brain-tools-and-the-loop-8m9",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">An AI agent is a program built on a language model that takes a goal, makes its own plan and carries it out with tools until the job is done.</p>\n\n    <div class=\"article-quote-box\">\n      <p>\"The fastest way to see it is through a video game NPC: start with a merchant who can say exactly one line and end with a guard who calls for backup on his own. The five-point version\n\n\n\n\nAgent = brain + body. The brain is a language model that thinks and plans. The body is its tools: whatever it can actually do. A model alone only writes text. P\"</p>\n      <cite>\u2014 DEV Community</cite>\n    </div>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>AI agents explained with a game NPC: brain, tools and the loop</strong> \u2014 a detailed, automation-assisted summary of reporting from DEV Community. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>Understanding AI agents through the conceptual lens of video game non-player characters helps demystify how artificial intelligence is evolving from simple text generation into active problem-solving. As language models become equipped with the capacity to plan and execute tasks independently, the boundary between static software and dynamic digital entities shifts significantly. For readers tracking technological shifts, this progression highlights a move toward systems that can autonomously handle complex, multi-step objectives.</p>\n\n    <h3>Technical context</h3>\n    <p>An AI agent functions by combining a language model acting as a thinking and planning brain with a set of tools that serve as its body. While a standard language model is limited to writing text based on prompts, an agent framework enables the software to take a goal, formulate its own plan, and carry it out using these tools until the task is complete. This architectural loop allows the program to move past static interactions and dynamically execute actions in response to its environment.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>An AI agent is a program built on a language model designed to take a goal, formulate a plan, and execute it autonomously.</li>\n      <li>The architecture of an agent consists of a brain for thinking and planning, paired with a body made of tools for taking action.</li>\n      <li>Unlike standard language models that only write text, agents use tools to carry out jobs until completion.</li>\n      <li>The progression of AI agents can be easily understood by comparing a basic video game NPC to an autonomous guard that calls for backup on its own.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://dev.to/aiskillsteam/ai-agents-explained-with-a-game-npc-brain-tools-and-the-loop-8m9\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">DEV Community \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-us-official--china-tested-a-new-kind-of-1796532204",
     "slug": "auto-us-official--china-tested-a-new-kind-of-1796532204",
     "title": "Mr. Informer Briefing: US official: China tested a new kind of space weapon nobody else has",

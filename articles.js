@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-us-official--china-tested-a-new-kind-of-1796532204",
+    "slug": "auto-us-official--china-tested-a-new-kind-of-1796532204",
+    "title": "Mr. Informer Briefing: US official: China tested a new kind of space weapon nobody else has",
+    "category": "Tech Pulse",
+    "readTime": "1 min read",
+    "date": "December 06, 2026 - 04:43",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech728540/1200/800",
+    "tags": [
+      "Tech Pulse",
+      "Spatial Computing",
+      "Wearables",
+      "AR/VR"
+    ],
+    "summary": "A Mr. Informer briefing summarizing Ars Technica's reporting on US official: China tested a new kind of space weapon nobody else has. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "Ars Technica",
+    "sourceUrl": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">&quot;China appears to have done something the United States has not done.&quot;</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>US official: China tested a new kind of space weapon nobody else has</strong> \u2014 a detailed, automation-assisted summary of reporting from Ars Technica. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>Developments in space capabilities highlight the ongoing strategic competition between major global powers, particularly regarding advanced technologies that remain unique to a single nation. For readers following global technology and defense, tracking these disclosures provides insight into how geopolitical rivalries are expanding beyond Earth. Understanding these shifts helps contextualize the evolving landscape of international security and technological superiority.</p>\n\n    <h3>Technical context</h3>\n    <p>According to the report, China tested a new kind of space weapon that currently has no equivalent developed by the United States or others. While specific technical blueprints or operational mechanisms are not detailed in the available text, the event points to a distinct capability demonstrated by China in orbit. This technological milestone underscores the rapid advancement of specialized systems designed for space domains.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>A US official stated that China tested a new kind of space weapon.</li>\n      <li>The reported weapon is of a type that no other nation currently possesses.</li>\n      <li>The development highlights capabilities that set China apart from the United States in this domain.</li>\n      <li>The event underscores ongoing advancements in space-based technological capabilities.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Ars Technica \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-openai-and-anthropic-say-newfound-crypto-1796508258",
     "slug": "auto-openai-and-anthropic-say-newfound-crypto-1796508258",
     "title": "Mr. Informer Briefing: OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",

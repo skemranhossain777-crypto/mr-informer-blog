@@ -1,5 +1,33 @@
 [
   {
+    "id": "auto-baseus--solar-powered-dash-cam-watches-y-1796886803",
+    "slug": "auto-baseus--solar-powered-dash-cam-watches-y-1796886803",
+    "title": "Mr. Informer Briefing: Baseus\u2019 solar-powered dash cam watches your parked car for two weeks, inside and out",
+    "category": "Cyber Security",
+    "readTime": "2 min read",
+    "date": "December 10, 2026 - 07:13",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech217567/1200/800",
+    "tags": [
+      "Cyber Security",
+      "Zero-Day",
+      "Cryptography",
+      "Network Safety"
+    ],
+    "summary": "A Mr. Informer briefing summarizing The Verge's reporting on Baseus\u2019 solar-powered dash cam watches your parked car for two weeks, inside and out. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "The Verge",
+    "sourceUrl": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time.</p>\n\n    <div class=\"article-quote-box\">\n      <p>\"The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar functionality using a rechargeable battery and an integrated solar panel so it doesn&#x27;t [\u2026]\"</p>\n      <cite>\u2014 The Verge</cite>\n    </div>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>Baseus\u2019 solar-powered dash cam watches your parked car for two weeks, inside and out</strong> \u2014 a detailed, automation-assisted summary of reporting from The Verge. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>Innovations in parking surveillance highlight how manufacturers are pushing the boundaries of autonomous vehicle accessories by tackling persistent power constraints. Devices that combine rechargeable batteries with solar panels reflect a growing industry trend toward self-sustaining hardware that minimizes the need for manual recharging or wiring into a car&#x27;s electrical system. For readers and vehicle owners, this development represents a step toward more reliable and continuous unattended security monitoring.</p>\n\n    <h3>Technical context</h3>\n    <p>The Baseus Security V2 Pro Dash Cam 4K utilizes an integrated solar panel paired with a rechargeable battery to power its operations. This setup allows the device to record incidents outside a parked and unattended vehicle for extended periods, such as two weeks. The technology relies on capturing solar energy to supplement its internal power source, enabling continuous surveillance without draining the vehicle&#x27;s own battery.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>Baseus announced the new Security V2 Pro Dash Cam 4K as an upgrade to its previous parking surveillance offerings.</li>\n      <li>The dash cam features an integrated solar panel and a rechargeable battery to sustain its operation while a car is unattended.</li>\n      <li>The device is designed to watch a parked car both inside and out for up to two weeks.</li>\n      <li>This announcement builds upon a similar dash cam model that Baseus introduced last year for recording outside vehicles.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">The Verge \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-agentphone-raises--4-5m-to-give-ai-agent-1796832090",
     "slug": "auto-agentphone-raises--4-5m-to-give-ai-agent-1796832090",
     "title": "Mr. Informer Briefing: AgentPhone raises $4.5M to give AI agents their own phone numbers",

@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-zoox-co-founder-s-newest-project-is-a-sh-1797072615",
+    "slug": "auto-zoox-co-founder-s-newest-project-is-a-sh-1797072615",
+    "title": "Mr. Informer Briefing: Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
+    "category": "AI & Future",
+    "readTime": "1 min read",
+    "date": "December 12, 2026 - 10:50",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech742548/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on Zoox co-founder\u2019s newest project is a shape-shifting delivery robot. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">Hyprlabs, the company co-founded by Tim Kentley-Klay, says it&#x27;s committed to a business model that eliminates delivery fees for customers.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>Zoox co-founder\u2019s newest project is a shape-shifting delivery robot</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>Innovations in last-mile logistics often focus on reducing operational costs, but ventures like Hyprlabs are targeting consumer-facing pricing models to disrupt traditional delivery ecosystems. By exploring approaches that eliminate delivery fees altogether, such companies signal a growing competitive pressure in the autonomous delivery space. For readers and industry observers alike, this highlights an ongoing shift toward rethinking how goods move in urban environments.</p>\n\n    <h3>Technical context</h3>\n    <p>Hyprlabs is developing a shape-shifting delivery robot, a concept spearheaded by Zoox co-founder Tim Kentley-Klay. While specific engineering details are limited in the source material, the design involves physical adaptability aimed at navigating delivery tasks. The company&#x27;s operational framework is built around a distinct business model designed to remove customer delivery fees.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>Tim Kentley-Klay, a co-founder of Zoox, has launched a new project called Hyprlabs.</li>\n      <li>The company is developing a delivery robot featuring a shape-shifting design.</li>\n      <li>Hyprlabs states it is committed to a business model that removes delivery fees for customers.</li>\n      <li>The initiative represents a new entry into the autonomous delivery and robotics market.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-sneaking-a-warrantless-wiretapping-exten-1797014986",
     "slug": "auto-sneaking-a-warrantless-wiretapping-exten-1797014986",
     "title": "Mr. Informer Briefing: Sneaking a warrantless wiretapping extension into Congress failed \u2014 for now",

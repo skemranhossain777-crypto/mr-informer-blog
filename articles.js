@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-el-ni-os-can-trigger-disease-outbreaks-1797194028",
+    "slug": "auto-el-ni-os-can-trigger-disease-outbreaks-1797194028",
+    "title": "Mr. Informer Briefing: El Ni\u00f1os can trigger disease outbreaks. Can surveillance get ahead of it?",
+    "category": "AI & Future",
+    "readTime": "1 min read",
+    "date": "December 13, 2026 - 20:33",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech498587/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing Ars Technica's reporting on El Ni\u00f1os can trigger disease outbreaks. Can surveillance get ahead of it?. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "Ars Technica",
+    "sourceUrl": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">As &quot;Super El Ni\u00f1o\u201d breaks records, an early-warning model can help detect disease.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>El Ni\u00f1os can trigger disease outbreaks. Can surveillance get ahead of it?</strong> \u2014 a detailed, automation-assisted summary of reporting from Ars Technica. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>The intersection of climate events and public health represents a critical area for modern technological intervention, as severe weather patterns increasingly threaten global populations. When climate phenomena like Super El Ni\u00f1os trigger disease outbreaks, early-warning systems become essential tools for public health officials trying to get ahead of potential crises. Readers should take away that combining environmental monitoring with disease surveillance is an emerging frontier in mitigating climate-driven health risks.</p>\n\n    <h3>Technical context</h3>\n    <p>The underlying technology relies on early-warning models designed to detect disease outbreaks associated with major climate disruptions like Super El Ni\u00f1os. By analyzing meteorological data and breaking climate records, these models attempt to forecast epidemiological risks before they fully materialize in affected populations. This approach bridges environmental science and health surveillance to provide actionable intelligence for disease prevention.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>Super El Ni\u00f1os are breaking records and can trigger significant disease outbreaks.</li>\n      <li>An early-warning model has been developed to help detect these climate-linked diseases.</li>\n      <li>This surveillance technology aims to get ahead of public health crises before they spread.</li>\n      <li>The approach connects meteorological monitoring directly with epidemiological protection.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Ars Technica \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-researchers-derailed-ai-cyberattacks-wit-1797132492",
     "slug": "auto-researchers-derailed-ai-cyberattacks-wit-1797132492",
     "title": "Mr. Informer Briefing: Researchers derailed AI cyberattacks with video games",

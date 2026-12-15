@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-oracle-said-it-immediately-sold-microsof-1797325457",
+    "slug": "auto-oracle-said-it-immediately-sold-microsof-1797325457",
+    "title": "Mr. Informer Briefing: Oracle said it immediately sold Microsoft\u2019s abandoned GPUs",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 15, 2026 - 09:04",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech844284/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on Oracle said it immediately sold Microsoft\u2019s abandoned GPUs. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle&#x27;s cloud.</p>\n\n    <div class=\"article-quote-box\">\n      <p>\"But the database giant says it had the last, profitable laugh.\"</p>\n      <cite>\u2014 TechCrunch</cite>\n    </div>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>Oracle said it immediately sold Microsoft\u2019s abandoned GPUs</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>Cloud infrastructure providers often manage massive, fluctuating demands for specialized hardware like GPUs as large technology companies scale their AI and cloud initiatives up or down. When a major client winds down a significant contract, the ability to quickly reallocate those resources highlights the high demand and agility required in the modern enterprise cloud market. For readers, this illustrates the dynamic nature of cloud capacity management and how infrastructure giants protect their bottom lines against shifting client strategies.</p>\n\n    <h3>Technical context</h3>\n    <p>The situation involves high-performance cloud computing resources, specifically graphics processing units (GPUs) that are typically utilized for heavy workloads like artificial intelligence and large database operations. Microsoft wound down a large contract utilizing Oracle&#x27;s cloud infrastructure, which houses these powerful hardware configurations. According to Oracle, the company was able to immediately resell the abandoned GPU capacity to other buyers, ensuring the hardware did not sit idle and remained profitable.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>Oracle confirmed that Microsoft recently wound down a large contract to use its cloud services.</li>\n      <li>The abandoned contract specifically involved a significant allocation of GPUs.</li>\n      <li>Despite the cancellation by Microsoft, Oracle stated that it immediately resold the hardware.</li>\n      <li>Oracle characterized the rapid reallocation of the GPUs as a profitable outcome for the database giant.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-for-sale--custom-space-program--ready-to-1797239679",
     "slug": "auto-for-sale--custom-space-program--ready-to-1797239679",
     "title": "Mr. Informer Briefing: For sale: Custom space program, ready to launch",

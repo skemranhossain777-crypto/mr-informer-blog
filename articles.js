@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-meta-brings-muse-to-india-after-forcing-1797398492",
+    "slug": "auto-meta-brings-muse-to-india-after-forcing-1797398492",
+    "title": "Mr. Informer Briefing: Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "category": "AI & Future",
+    "readTime": "1 min read",
+    "date": "December 16, 2026 - 05:21",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech151179/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on Meta brings Muse to India after forcing Instinct off WhatsApp. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">Muse app will be available only on iOS in India at launch</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>Meta brings Muse to India after forcing Instinct off WhatsApp</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>The arrival of the Muse app in India, following the removal of Instinct from WhatsApp, illustrates how major tech platforms continually adjust their software ecosystems and regional offerings. Such platform shifts highlight the dynamic nature of app availability and distribution strategies in key global markets like India. Readers should note how rapidly software lineups can change on popular messaging and mobile platforms.</p>\n\n    <h3>Technical context</h3>\n    <p>The launch involves the Muse app becoming available specifically on the iOS operating system for users in India. This deployment follows a transition where a different application, Instinct, was forced off the WhatsApp platform. The underlying mechanics concern application deployment protocols and platform compatibility constraints governed by mobile operating systems and messaging ecosystems.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>Meta is bringing the Muse app to the Indian market.</li>\n      <li>The rollout of Muse follows the removal of Instinct from WhatsApp.</li>\n      <li>The Muse app will initially be available exclusively on iOS at launch.</li>\n      <li>The deployment targets users located specifically in India.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-oracle-said-it-immediately-sold-microsof-1797325457",
     "slug": "auto-oracle-said-it-immediately-sold-microsof-1797325457",
     "title": "Mr. Informer Briefing: Oracle said it immediately sold Microsoft\u2019s abandoned GPUs",

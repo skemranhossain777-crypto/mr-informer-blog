@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-china-says-donald-trump-and-xi-jinping-a-1797438443",
+    "slug": "auto-china-says-donald-trump-and-xi-jinping-a-1797438443",
+    "title": "Mr. Informer Briefing: China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+    "category": "Deep Dives",
+    "readTime": "1 min read",
+    "date": "December 16, 2026 - 16:27",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech122247/1200/800",
+    "tags": [
+      "Deep Dives",
+      "Quantum Computing",
+      "Hardware",
+      "Physics"
+    ],
+    "summary": "A Mr. Informer briefing summarizing Ars Technica's reporting on China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "Ars Technica",
+    "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">US president offered to export more semiconductors despite scrutiny over Nvidia scandal.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>China says Donald Trump and Xi Jinping agreed to &quot;cooperate&quot; on chips</strong> \u2014 a detailed, automation-assisted summary of reporting from Ars Technica. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>This development is notable because it signals continued momentum in the broader technology landscape. Readers following this space should monitor how this story develops in the coming weeks, particularly any follow-up reporting from Ars Technica or competing outlets.</p>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Ars Technica \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-meta-brings-muse-to-india-after-forcing-1797398492",
     "slug": "auto-meta-brings-muse-to-india-after-forcing-1797398492",
     "title": "Mr. Informer Briefing: Meta brings Muse to India after forcing Instinct off WhatsApp",

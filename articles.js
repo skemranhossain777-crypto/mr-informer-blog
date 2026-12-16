@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-fintech-vc-ribbit-capital-eyes--1-5b-acr-1797464264",
+    "slug": "auto-fintech-vc-ribbit-capital-eyes--1-5b-acr-1797464264",
+    "title": "Mr. Informer Briefing: Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 16, 2026 - 23:37",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech373961/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on Fintech VC Ribbit Capital eyes $1.5B across three new funds. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>Fintech VC Ribbit Capital eyes $1.5B across three new funds</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>Venture capital activity of this scale highlights ongoing investor interest and capital deployment within the fintech sector, reflecting how major investment firms continue to back financial technology innovations. For readers tracking the industry, large funding vehicles indicate where significant financial resources are being concentrated to fuel future market developments. Understanding these fundraising trends offers a clearer picture of the macroeconomic health and strategic direction of the startup ecosystem.</p>\n\n    <h3>Technical context</h3>\n    <p>Ribbit Capital is setting up three distinct investment vehicles, each designed to capture a $500 million fundraising target. These specialized funds function as pooled capital structures that allow the venture firm to source, invest in, and manage a broad portfolio of early- to late-stage fintech companies. By dividing the total capital into three separate targets, the firm can strategically allocate resources across different sectors or stages of business growth.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>Ribbit Capital is targeting a total of $1.5 billion across its upcoming financial efforts.</li>\n      <li>The capital is being divided evenly among three distinct investment vehicles.</li>\n      <li>Each of the three new funds holds a specific fundraising goal of $500 million.</li>\n      <li>The initiative represents a major capital-raising move for the venture firm within the fintech space.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-china-says-donald-trump-and-xi-jinping-a-1797438443",
     "slug": "auto-china-says-donald-trump-and-xi-jinping-a-1797438443",
     "title": "Mr. Informer Briefing: China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",

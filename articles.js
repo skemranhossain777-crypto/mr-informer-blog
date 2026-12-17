@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-apple-s-vision-pro--feels-like-a-dead-pr-1797479352",
+    "slug": "auto-apple-s-vision-pro--feels-like-a-dead-pr-1797479352",
+    "title": "Mr. Informer Briefing: Apple\u2019s Vision Pro \u201cfeels like a dead product\u201d to its own retail staff",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 17, 2026 - 03:49",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech2431/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on Apple\u2019s Vision Pro \u201cfeels like a dead product\u201d to its own retail staff. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">Only 3 of Apple&#x27;s 269 stores still bother stocking the Vision Pro.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>Apple\u2019s Vision Pro \u201cfeels like a dead product\u201d to its own retail staff</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>When flagship hardware fails to maintain physical retail presence, it highlights the severe challenges companies face in sustaining consumer interest for nascent technology categories. In the broader tech industry, high-priced spatial computing devices are struggling to transition from early-adopter novelty to everyday consumer electronics. Readers should take away that even massive consumer tech brands face steep hurdles when trying to establish entirely new product ecosystems without steady retail support and buyer demand.</p>\n\n    <h3>Technical context</h3>\n    <p>The Apple Vision Pro is a spatial computing headset distributed and maintained through physical retail locations, which rely on adequate in-store inventory to demonstrate and sell the device. According to the reported data, distribution has severely dwindled across Apple&#x27;s store network, leaving only a tiny fraction of locations actively stocking the hardware. This dramatic drop in physical availability points to a breakdown in the supply and retail pipeline for the product.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>Apple retail staff reportedly view the Vision Pro as a dead product.</li>\n      <li>Out of 269 total Apple stores, only 3 still bother stocking the device.</li>\n      <li>The reported data highlights a massive drop in physical retail support for the spatial computing headset.</li>\n      <li>The situation underscores the difficult market hurdles facing expensive new hardware categories.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-fintech-vc-ribbit-capital-eyes--1-5b-acr-1797464264",
     "slug": "auto-fintech-vc-ribbit-capital-eyes--1-5b-acr-1797464264",
     "title": "Mr. Informer Briefing: Fintech VC Ribbit Capital eyes $1.5B across three new funds",

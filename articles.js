@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-openai-adds-live-video-chat-to-chatgpt-1797613367",
+    "slug": "auto-openai-adds-live-video-chat-to-chatgpt-1797613367",
+    "title": "Mr. Informer Briefing: OpenAI adds live video chat to ChatGPT",
+    "category": "AI & Future",
+    "readTime": "1 min read",
+    "date": "December 18, 2026 - 17:02",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech728484/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on OpenAI adds live video chat to ChatGPT. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">The feature is powered by a new model called GPT-Live-1.2</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>OpenAI adds live video chat to ChatGPT</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>The introduction of live video chat capabilities represents a major step forward for interactive artificial intelligence assistants. As tech companies continue to push the boundaries of real-time communication, users can expect more fluid and dynamic interactions with their devices. This development highlights the broader industry trend of integrating multimodal capabilities into consumer-facing AI products.</p>\n\n    <h3>Technical context</h3>\n    <p>The new live video chat feature is powered by a specific underlying model called GPT-Live-1.2. While the excerpt does not detail the exact mechanics of the video processing, it indicates that this dedicated model serves as the technological foundation for the capability. This shows how specialized models are being deployed to handle continuous, real-time audio-visual data streams.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>OpenAI has added a live video chat feature to ChatGPT.</li>\n      <li>The new capability is powered by a model called GPT-Live-1.2.</li>\n      <li>TechCrunch reported the integration of this feature.</li>\n      <li>The update expands how users can interact with ChatGPT in real time.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-india-s-deep-tech-ambitions-collide-with-1797594257",
     "slug": "auto-india-s-deep-tech-ambitions-collide-with-1797594257",
     "title": "Mr. Informer Briefing: India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",

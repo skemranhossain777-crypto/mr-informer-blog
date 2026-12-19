@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-linux-app-support-fixes-one-of-the-googl-1797670444",
+    "slug": "auto-linux-app-support-fixes-one-of-the-googl-1797670444",
+    "title": "Mr. Informer Briefing: Linux app support fixes one of the Googlebooks\u2019 biggest problems",
+    "category": "Tech Pulse",
+    "readTime": "2 min read",
+    "date": "December 19, 2026 - 08:54",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech240286/1200/800",
+    "tags": [
+      "Tech Pulse",
+      "Spatial Computing",
+      "Wearables",
+      "AR/VR"
+    ],
+    "summary": "A Mr. Informer briefing summarizing The Verge's reporting on Linux app support fixes one of the Googlebooks\u2019 biggest problems. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "The Verge",
+    "sourceUrl": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">Googlebooks finally have something they should have launched with: a full desktop version of Chrome.</p>\n\n    <div class=\"article-quote-box\">\n      <p>\"When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [\u2026]\"</p>\n      <cite>\u2014 The Verge</cite>\n    </div>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>Linux app support fixes one of the Googlebooks\u2019 biggest problems</strong> \u2014 a detailed, automation-assisted summary of reporting from The Verge. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>The expansion of software capabilities on emerging hardware platforms highlights the ongoing challenge of bridging the gap between mobile and desktop experiences. When early hardware releases ship with limited browser functionality, it can restrict user utility and hinder broader adoption. Readers should take away that platform maturation often relies on retrofitting essential desktop features to meet user expectations.</p>\n\n    <h3>Technical context</h3>\n    <p>The newly implemented Linux app support addresses previous limitations where early devices were restricted to mobile browsers and a version of Chrome for Android that lacked key desktop features. While the Android-based browser supported extensions, it omitted other important desktop functionalities that users expect from a full computing experience. Introducing a full desktop version of Chrome through Linux app support provides the missing capabilities required to solve this major limitation.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>Googlebooks now feature a full desktop version of Chrome to address a major initial limitation.</li>\n      <li>Initial releases of the devices earlier this year were restricted to using mobile browsers.</li>\n      <li>The earlier Chrome for Android version shipped with the devices supported extensions but lacked other important desktop features.</li>\n      <li>The new Linux app support fixes one of the biggest problems the platform faced since launch.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">The Verge \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-meta-can-use-your-muse-conversations-to-1797649127",
     "slug": "auto-meta-can-use-your-muse-conversations-to-1797649127",
     "title": "Mr. Informer Briefing: Meta can use your Muse conversations to personalize ads on Facebook and Instagram",

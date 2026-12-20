@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-faa-whistleblower-says-ai-rollout-is-lea-1797778601",
+    "slug": "auto-faa-whistleblower-says-ai-rollout-is-lea-1797778601",
+    "title": "Mr. Informer Briefing: FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 20, 2026 - 14:56",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech902623/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>The integration of artificial intelligence into critical infrastructure sectors like aviation highlights the friction often associated with rapid technological change. As agencies rush to adopt advanced automation, ensuring that operational tools are properly understood and vetted by human workers is essential for maintaining safety and efficiency. Readers should note that introducing unpolished software into high-stress environments can create significant usability challenges rather than resolving them.</p>\n\n    <h3>Technical context</h3>\n    <p>The Federal Aviation Administration deployed an artificial intelligence tool known as the SMART system to assist with operations. According to a whistleblower report, the deployment process was characterized as a hasty integration. This rapid rollout ultimately resulted in air traffic controllers experiencing confusion and frustration with the new technology.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>An FAA whistleblower raised concerns regarding the rollout of a new artificial intelligence tool called the SMART system.</li>\n      <li>The software integration was described as hasty, causing significant confusion and frustration among air traffic controllers.</li>\n      <li>The technology is designed to assist with air traffic control operations within the Federal Aviation Administration.</li>\n      <li>Human operators are reportedly struggling to adapt to the new AI-driven workflow in their daily tasks.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-kathy-hochul-s-veto-looks-like-good-news-1797756648",
     "slug": "auto-kathy-hochul-s-veto-looks-like-good-news-1797756648",
     "title": "Mr. Informer Briefing: Kathy Hochul\u2019s veto looks like good news for NYC surveillance pricing ban",

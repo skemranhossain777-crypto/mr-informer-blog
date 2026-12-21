@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-google-blames--editorial-lapse--for-dele-1797885142",
+    "slug": "auto-google-blames--editorial-lapse--for-dele-1797885142",
+    "title": "Mr. Informer Briefing: Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 21, 2026 - 20:32",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech299559/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">The company says the since-deleted Google Cloud post was framed too broadly and didn&#x27;t reflect its Search team&#x27;s official guidance.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>When major tech platforms communicate about how artificial intelligence integration impacts web traffic, transparency is critical for publishers and digital ecosystems who rely on search visibility. This incident highlights the sensitive nature of balancing AI-driven search features with publisher concerns over traffic declines. Readers should take away that official corporate messaging can sometimes suffer from internal miscommunication, requiring careful scrutiny of how tech giants address the downstream effects of their products.</p>\n\n    <h3>Technical context</h3>\n    <p>The situation involves a Google Cloud blog post that discussed the intersection of AI search and traffic declines before being removed by the company. According to Google, the post was framed too broadly and failed to accurately reflect the official guidance issued by its Search team. This administrative error underscores the challenges large organizations face in aligning internal messaging across distinct corporate divisions like cloud services and core search.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>Google deleted a Google Cloud blog post that addressed AI search and traffic declines.</li>\n      <li>The company attributed the removal to an editorial lapse in how the post was framed.</li>\n      <li>Google stated that the deleted content did not accurately reflect its Search team&#x27;s official guidance.</li>\n      <li>The incident highlights internal communication challenges regarding the impact of AI on web traffic.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-the-best-at-t-iphone-deals--trade-ins--p-1797846733",
     "slug": "auto-the-best-at-t-iphone-deals--trade-ins--p-1797846733",
     "title": "Mr. Informer Briefing: The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",

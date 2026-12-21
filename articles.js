@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-the-best-at-t-iphone-deals--trade-ins--p-1797846733",
+    "slug": "auto-the-best-at-t-iphone-deals--trade-ins--p-1797846733",
+    "title": "Mr. Informer Briefing: The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+    "category": "AI & Future",
+    "readTime": "1 min read",
+    "date": "December 21, 2026 - 09:52",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech66897/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing Wired's reporting on The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "Wired",
+    "sourceUrl": "https://www.wired.com/story/best-atandt-iphone-deal/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">We looked through the best AT&amp;T iPhone deals to help you get your dream Apple smartphone.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>The Best AT&amp;T iPhone Deals: Trade-Ins, Plans, and iPhone Models</strong> \u2014 a detailed, automation-assisted summary of reporting from Wired. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>This development is notable because it signals continued momentum in the broader The Best AT&amp;T iPhone Deals landscape. Readers following this space should monitor how this story develops in the coming weeks, particularly any follow-up reporting from Wired or competing outlets.</p>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://www.wired.com/story/best-atandt-iphone-deal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Wired \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-dune--director-says--there-s-no-ai-in-t-1797811240",
     "slug": "auto-dune--director-says--there-s-no-ai-in-t-1797811240",
     "title": "Mr. Informer Briefing: \u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",

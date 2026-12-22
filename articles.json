@@ -1,5 +1,33 @@
 [
   {
+    "id": "auto-there-s-good-news-and-bad-news-in-anthro-1797964050",
+    "slug": "auto-there-s-good-news-and-bad-news-in-anthro-1797964050",
+    "title": "Mr. Informer Briefing: There\u2019s Good News and Bad News in Anthropic\u2019s New Open-Source Patch Report",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 22, 2026 - 18:27",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech510461/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing Wired's reporting on There\u2019s Good News and Bad News in Anthropic\u2019s New Open-Source Patch Report. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "Wired",
+    "sourceUrl": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">Anthropic\u2019s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs.</p>\n\n    <div class=\"article-quote-box\">\n      <p>\"But the latest numbers show defenders are still overwhelmed by flaws.\"</p>\n      <cite>\u2014 Wired</cite>\n    </div>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>There\u2019s Good News and Bad News in Anthropic\u2019s New Open-Source Patch Report</strong> \u2014 a detailed, automation-assisted summary of reporting from Wired. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>As artificial intelligence increasingly moves from merely identifying software vulnerabilities to actively writing patches for them, the dynamics between defenders and attackers are shifting. This development highlights the ongoing struggle security teams face as they attempt to manage an overwhelming volume of software flaws. Readers should understand that while AI tools are improving in their capability to remediate issues, human defenders continue to struggle with the sheer scale of the workload required to keep systems secure.</p>\n\n    <h3>Technical context</h3>\n    <p>The report examines Anthropic&#x27;s Claude and its capabilities regarding software vulnerabilities, specifically distinguishing between bug discovery and patch generation. Generating a functional patch involves understanding the underlying code structure and applying a secure fix without introducing regressions or breaking functionality. Despite these advanced technical improvements in automated code remediation, the overall metrics demonstrate that the sheer quantity of discovered vulnerabilities still outpaces the capacity of human defenders to process them.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>Anthropic released a new open-source patch report detailing the capabilities of Claude.</li>\n      <li>Claude is showing improvement not just in finding bugs, but in writing decent patches for software vulnerabilities.</li>\n      <li>The latest numbers from the report indicate that human defenders are still overwhelmed by flaws.</li>\n      <li>The situation underscores a persistent gap between automated remediation and the manageable workload for security teams.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Wired \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-microsoft-ceo-blasts-ai-labs-for-creatin-1797932425",
     "slug": "auto-microsoft-ceo-blasts-ai-labs-for-creatin-1797932425",
     "title": "Mr. Informer Briefing: Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",

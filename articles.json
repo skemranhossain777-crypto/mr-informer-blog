@@ -1,5 +1,33 @@
 [
   {
+    "id": "auto-eff-s-new-browser-extension-strips-googl-1797906485",
+    "slug": "auto-eff-s-new-browser-extension-strips-googl-1797906485",
+    "title": "Mr. Informer Briefing: EFF's new browser extension strips Google and Bing down to Just the Links",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 22, 2026 - 02:28",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech907059/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing Ars Technica's reporting on EFF's new browser extension strips Google and Bing down to Just the Links. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "Ars Technica",
+    "sourceUrl": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">A clever workaround strips AI summaries while preserving useful search tools.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>EFF&#x27;s new browser extension strips Google and Bing down to Just the Links</strong> \u2014 a detailed, automation-assisted summary of reporting from Ars Technica. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>As search engines increasingly prioritize built-in AI summaries over direct web links, tools that offer users a way to bypass these automated features highlight a growing tension in how people access information online. This development reflects a broader user desire for streamlined, distraction-free browsing experiences that prioritize direct navigation over synthesized content. Readers should take away that browser extensions are emerging as practical user-side solutions to regain control over their digital interfaces and search outputs.</p>\n\n    <h3>Technical context</h3>\n    <p>The newly released browser extension from the Electronic Frontier Foundation functions as a workaround designed to modify how search results are displayed. By targeting the underlying structure of Google and Bing search pages, the tool strips away generated AI summaries while keeping the remaining search tools and links intact. This client-side intervention allows users to alter their web interaction without changing the underlying backend of the major search engines themselves.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>The Electronic Frontier Foundation has released a new browser extension targeting major search engines.</li>\n      <li>The extension specifically works on Google and Bing to alter how search results appear to users.</li>\n      <li>Its primary function is to strip away AI-generated summaries from the search pages.</li>\n      <li>The tool manages to preserve useful search tools while removing the AI-driven content.</li>\n      <li>This clever workaround provides a more streamlined, link-focused search experience for the user.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Ars Technica \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-google-blames--editorial-lapse--for-dele-1797885142",
     "slug": "auto-google-blames--editorial-lapse--for-dele-1797885142",
     "title": "Mr. Informer Briefing: Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",

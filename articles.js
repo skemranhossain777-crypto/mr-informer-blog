@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-palo-alto-networks-to-acquire-terra-secu-1798050134",
+    "slug": "auto-palo-alto-networks-to-acquire-terra-secu-1798050134",
+    "title": "Mr. Informer Briefing: Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "category": "AI & Future",
+    "readTime": "1 min read",
+    "date": "December 23, 2026 - 18:22",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech12202/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on Palo Alto Networks to acquire Terra Security to tackle AI security threats. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>Palo Alto Networks to acquire Terra Security to tackle AI security threats</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>This acquisition highlights how major cybersecurity firms are increasingly integrating specialized artificial intelligence tools to stay ahead of automated threats. As malicious actors adopt AI to discover and exploit vulnerabilities at scale, defensive systems must evolve to match that speed. Readers should note that proactive patching powered by AI is becoming a core battleground in enterprise security.</p>\n\n    <h3>Technical context</h3>\n    <p>The integration focuses on helping organizations patch security flaws before AI-driven attackers can exploit them. While specific protocols are not detailed, this capability involves automated detection and remediation systems designed to counteract machine-speed exploits. Palo Alto Networks is acquiring Terra Security to bolster these defensive defenses against advanced AI threats.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>Palo Alto Networks has announced an agreement to acquire Terra Security.</li>\n      <li>The primary goal of the purchase is to help organizations patch security flaws.</li>\n      <li>The acquisition is specifically aimed at tackling emerging AI security threats.</li>\n      <li>The technology is intended to neutralize vulnerabilities before AI attackers can exploit them.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-grammarly-settles-lawsuit-from-authors-o-1798017599",
     "slug": "auto-grammarly-settles-lawsuit-from-authors-o-1798017599",
     "title": "Mr. Informer Briefing: Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",

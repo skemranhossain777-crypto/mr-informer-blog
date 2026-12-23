@@ -1,5 +1,33 @@
 [
   {
+    "id": "auto-grammarly-settles-lawsuit-from-authors-o-1798017599",
+    "slug": "auto-grammarly-settles-lawsuit-from-authors-o-1798017599",
+    "title": "Mr. Informer Briefing: Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 23, 2026 - 09:19",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech828433/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing The Verge's reporting on Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "The Verge",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its &quot;Expert Review&quot; AI feature that used the names of Verge staff members and other experts without permission.</p>\n\n    <div class=\"article-quote-box\">\n      <p>\"Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [\u2026]\"</p>\n      <cite>\u2014 The Verge</cite>\n    </div>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature</strong> \u2014 a detailed, automation-assisted summary of reporting from The Verge. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>This legal dispute highlights the growing friction between technology companies deploying artificial intelligence tools and the rights of individuals whose identities or professional names are utilized without authorization. As generative AI features become more deeply integrated into consumer and professional software platforms, the unauthorized use of real names and personas poses significant liability risks for developers. For readers and industry observers, this case serves as a cautionary tale about the legal boundaries governing AI feature development and marketing practices.</p>\n\n    <h3>Technical context</h3>\n    <p>The controversy centers on Grammarly&#x27;s &quot;Expert Review&quot; feature, an artificial intelligence tool developed by parent company Superhuman. According to the lawsuit, this specific feature improperly incorporated the names of industry experts and media staff members, such as those from The Verge, without their consent. The class-action complaint, filed by journalist Julia Angwin, specifically targeted violations of privacy and publicity rights stemming from how the AI feature operated.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>Grammarly parent company Superhuman agreed to settle a lawsuit for $3 million to $3.5 million.</li>\n      <li>The legal challenge focused on the company&#x27;s AI-driven &quot;Expert Review&quot; feature.</li>\n      <li>Journalist Julia Angwin filed the class-action lawsuit earlier in the year.</li>\n      <li>The complaint alleged that the feature used the names of Verge staff members and other experts without permission.</li>\n      <li>The lawsuit claimed these actions violated the privacy and publicity rights of the affected individuals.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">The Verge \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-friend-s-ai-pendant-now-does-errands---f-1797987132",
     "slug": "auto-friend-s-ai-pendant-now-does-errands---f-1797987132",
     "title": "Mr. Informer Briefing: Friend\u2019s AI pendant now does errands \u2014\u00a0for a whopping $999 a month",

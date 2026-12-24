@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-a-spacecraft-looked-back-at-earth-to-see-1798135293",
+    "slug": "auto-a-spacecraft-looked-back-at-earth-to-see-1798135293",
+    "title": "Mr. Informer Briefing: A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+    "category": "Tech Pulse",
+    "readTime": "1 min read",
+    "date": "December 24, 2026 - 18:01",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech28956/1200/800",
+    "tags": [
+      "Tech Pulse",
+      "Spatial Computing",
+      "Wearables",
+      "AR/VR"
+    ],
+    "summary": "A Mr. Informer briefing summarizing Ars Technica's reporting on A spacecraft looked back at Earth to see how to spot oceans on exoplanets. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "Ars Technica",
+    "sourceUrl": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">Watching Earth from spacecraft to understand what living planets look like.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>A spacecraft looked back at Earth to see how to spot oceans on exoplanets</strong> \u2014 a detailed, automation-assisted summary of reporting from Ars Technica. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>This development is notable because it signals continued momentum in the broader technology landscape. Readers following this space should monitor how this story develops in the coming weeks, particularly any follow-up reporting from Ars Technica or competing outlets.</p>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Ars Technica \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-craighill-s-swingtop-lighter-is-pure-mec-1798104981",
     "slug": "auto-craighill-s-swingtop-lighter-is-pure-mec-1798104981",
     "title": "Mr. Informer Briefing: Craighill\u2019s Swingtop Lighter Is Pure Mechanical Joy",

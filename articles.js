@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-one-company-says-congress-just-gave-it-a-1798304677",
+    "slug": "auto-one-company-says-congress-just-gave-it-a-1798304677",
+    "title": "Mr. Informer Briefing: One company says Congress just gave it a green light for deep-sea mining",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 26, 2026 - 17:04",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech474950/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing The Verge's reporting on One company says Congress just gave it a green light for deep-sea mining. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "The Verge",
+    "sourceUrl": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">The Trump administration just certified one company&#x27;s plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor.</p>\n\n    <div class=\"article-quote-box\">\n      <p>\"Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still [\u2026]\"</p>\n      <cite>\u2014 The Verge</cite>\n    </div>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>One company says Congress just gave it a green light for deep-sea mining</strong> \u2014 a detailed, automation-assisted summary of reporting from The Verge. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>This development highlights the growing tensions between unilateral national actions and international negotiations regarding the governance of emerging commercial industries. As companies seek authorization to exploit the seafloor, policymakers and international observers must grapple with environmental concerns and regulatory frameworks. For readers, this saga illustrates the friction between rapid industrial ambitions and the slower, contentious process of establishing global environmental rules.</p>\n\n    <h3>Technical context</h3>\n    <p>The situation involves the Trump administration certifying plans for a company to engage in deep-sea mining, an industrial effort aimed at extracting minerals from the ocean floor. This process moves forward while broader international negotiations are ongoing to determine the official rules that should govern such seafloor operations. The controversy stems from the administration attempting to unilaterally permit these mining activities ahead of finalized international agreements.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>The Trump administration certified a company&#x27;s plans to mine the deep sea.</li>\n      <li>International negotiations are still ongoing to establish rules for deep-sea mining.</li>\n      <li>Democrats and lawmakers from other countries have criticized the administration&#x27;s decision.</li>\n      <li>Critics argue the administration is attempting to unilaterally allow companies to raid the seafloor.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">The Verge \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-a-look-back-at-the-european-unicorns-of-1798276390",
     "slug": "auto-a-look-back-at-the-european-unicorns-of-1798276390",
     "title": "Mr. Informer Briefing: A look back at the European unicorns of 2026",

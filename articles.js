@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-north-korean-crypto-hacks-are-reportedly-1798373871",
+    "slug": "auto-north-korean-crypto-hacks-are-reportedly-1798373871",
+    "title": "Mr. Informer Briefing: North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 27, 2026 - 12:17",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech925160/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on North Korean crypto hacks are reportedly powered by AI and social engineering. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>North Korean crypto hacks are reportedly powered by AI and social engineering</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>Cybersecurity threats in the digital asset sector increasingly involve sophisticated tactics like artificial intelligence and social engineering, posing major challenges for exchanges and users alike. This incident highlights the ongoing vulnerabilities within cryptocurrency platforms and the persistent threat actors targeting them. Readers should take away that even major financial institutions face high-stakes security breaches from advanced state-backed actors.</p>\n\n    <h3>Technical context</h3>\n    <p>The report indicates that threat actors compromised individual worker computers at a major cryptocurrency exchange before a larger system-level halt. This approach suggests a reliance on human-targeted attack vectors, such as social engineering, to gain initial access to secure environments. Such methods bypass perimeter defenses by exploiting individual users to infiltrate corporate infrastructure.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>North Korean hackers reportedly compromised the computers of at least five workers at the cryptocurrency exchange Binance.</li>\n      <li>The reported compromise occurred prior to a significant $6.3 billion hack that forced Binance to pause withdrawals for several days.</li>\n      <li>The threat activity is reportedly powered by a combination of artificial intelligence and social engineering tactics.</li>\n      <li>The incident underscores the ongoing security challenges facing major cryptocurrency platforms from state-sponsored cyber operations.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-the-best-tech-of-2026-wasn-t-the-stuff-c-1798341392",
     "slug": "auto-the-best-tech-of-2026-wasn-t-the-stuff-c-1798341392",
     "title": "Mr. Informer Briefing: The best tech of 2026 wasn't the stuff companies wanted me to buy",

@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-the-beats-powerbeats-pro-2-are--80-off-1798580337",
+    "slug": "auto-the-beats-powerbeats-pro-2-are--80-off-1798580337",
+    "title": "Mr. Informer Briefing: The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 29, 2026 - 21:38",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech446840/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing The Verge's reporting on The Beats Powerbeats Pro 2 are $80 off, marking a new low price. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "The Verge",
+    "sourceUrl": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">If getting more exercise is on your list of New Year\u2019s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price.</p>\n\n    <div class=\"article-quote-box\">\n      <p>\"Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy. Other colors are also on sale for $10 [\u2026]\"</p>\n      <cite>\u2014 The Verge</cite>\n    </div>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>The Beats Powerbeats Pro 2 are $80 off, marking a new low price</strong> \u2014 a detailed, automation-assisted summary of reporting from The Verge. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>Discounts on popular tech accessories often coincide with seasonal buying windows and promotional periods like New Year&#x27;s resolutions, making premium hardware more accessible to consumers. This kind of price drop highlights how retailers use targeted sales to move specific colorways and inventory. For readers looking to upgrade their workout gear, such promotions offer a timely opportunity to purchase high-end fitness earbuds at a reduced cost.</p>\n\n    <h3>Technical context</h3>\n    <p>The Beats Powerbeats Pro 2 are fitness-focused earbuds designed to cater to users engaging in exercise and physical activity. While specific internal technical specifications are not provided in the excerpt, the product is recognized as a favorite among fitness enthusiasts. The current promotion applies a direct price reduction to the black-and-gray model, alongside varied discounts for other color options.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>The Beats Powerbeats Pro 2 are currently on sale for a new low price of $169.99.</li>\n      <li>The current discount amounts to $80 off the regular price.</li>\n      <li>The primary promotion is available for the black-and-gray model at Best Buy.</li>\n      <li>The sale runs through December 31st.</li>\n      <li>Other color options are also receiving price reductions as part of the sale.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">The Verge \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-ai-s-gift-to-workers-in-2027-could-be-mo-1798553415",
     "slug": "auto-ai-s-gift-to-workers-in-2027-could-be-mo-1798553415",
     "title": "Mr. Informer Briefing: AI\u2019s gift to workers in 2027 could be more security holes to patch",

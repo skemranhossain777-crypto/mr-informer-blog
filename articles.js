@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-the-tvs-from-ces-2027-that-have-been-ann-1798672950",
+    "slug": "auto-the-tvs-from-ces-2027-that-have-been-ann-1798672950",
+    "title": "Mr. Informer Briefing: The TVs from CES 2027 that have been announced so far",
+    "category": "Tech Pulse",
+    "readTime": "1 min read",
+    "date": "December 30, 2026 - 23:22",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech173260/1200/800",
+    "tags": [
+      "Tech Pulse",
+      "Spatial Computing",
+      "Wearables",
+      "AR/VR"
+    ],
+    "summary": "A Mr. Informer briefing summarizing Engadget's reporting on The TVs from CES 2027 that have been announced so far. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "Engadget",
+    "sourceUrl": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">TV makers are doubling down on Micro RGB ahead of CES 2027.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>The TVs from CES 2027 that have been announced so far</strong> \u2014 a detailed, automation-assisted summary of reporting from Engadget. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>The annual consumer electronics trade show cycle frequently highlights shifting priorities in display hardware as manufacturers compete for market dominance. Announcements leading up to events like CES 2027 offer a preview of the upcoming technologies that will shape home entertainment and consumer displays. Readers should note how early product messaging helps signal broader industry trends and the future direction of television manufacturing.</p>\n\n    <h3>Technical context</h3>\n    <p>The reporting indicates that TV makers are currently focusing their development efforts on Micro RGB display technology ahead of the upcoming trade show. While specific technical protocols and hardware implementations are not detailed in the source material, this points to an ongoing evolution in panel composition and pixel illumination. Understanding this focus helps frame how display manufacturers are working to improve visual performance in their upcoming product lines.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>TV makers are focusing heavily on Micro RGB technology ahead of CES 2027.</li>\n      <li>The announcement highlights early trends emerging in the television manufacturing sector.</li>\n      <li>Display innovations continue to be a primary area of competition for hardware brands.</li>\n      <li>Consumers can expect more details on these new TV models as the event approaches.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Engadget \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-smart-gadget-vendors-made-dumb-devices-f-1798636819",
     "slug": "auto-smart-gadget-vendors-made-dumb-devices-f-1798636819",
     "title": "Mr. Informer Briefing: Smart gadget vendors made dumb devices feel smart in 2026",

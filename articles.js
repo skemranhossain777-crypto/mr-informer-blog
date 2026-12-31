@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-trump-signs-ban-on-prediction-market-gam-1798711022",
+    "slug": "auto-trump-signs-ban-on-prediction-market-gam-1798711022",
+    "title": "Mr. Informer Briefing: Trump signs ban on prediction market gambling involving war and death",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 31, 2026 - 09:57",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech809968/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing The Verge's reporting on Trump signs ban on prediction market gambling involving war and death. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "The Verge",
+    "sourceUrl": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer.</p>\n\n    <div class=\"article-quote-box\">\n      <p>\"The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the [\u2026]\"</p>\n      <cite>\u2014 The Verge</cite>\n    </div>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>Trump signs ban on prediction market gambling involving war and death</strong> \u2014 a detailed, automation-assisted summary of reporting from The Verge. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>This development represents a significant regulatory intervention into the operation of prediction markets like Kalshi and Polymarket. By restricting the types of contracts these platforms can offer, the new legislation shapes how emerging financial instruments intersect with sensitive global events. Readers should take away that regulatory bodies are tightening oversight on speculative trading involving real-world conflicts and human tragedy.</p>\n\n    <h3>Technical context</h3>\n    <p>The new legislation widens existing bans on specific contracts offered by Commodity Futures Trading Commission (CFTC)-registered prediction markets. Previously, the CFTC held the authority to block wagers determined to be against the public interest. The newly signed law explicitly targets prediction market gambling involving war and death, limiting the scope of contracts these platforms can legally facilitate.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>The White House announced that the president signed new legislation banning prediction market gambling involving war and death.</li>\n      <li>The legislation widens existing restrictions on what contracts CFTC-registered prediction markets can offer.</li>\n      <li>Affected platforms mentioned include Kalshi and Polymarket.</li>\n      <li>The CFTC previously held the power to block wagers determined to be against the public interest.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://www.theverge.com/news/1063637/death-bets-prediction-market-law\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">The Verge \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-the-epa-won-t-pull-the-plug-on-its-onlin-1798680548",
     "slug": "auto-the-epa-won-t-pull-the-plug-on-its-onlin-1798680548",
     "title": "Mr. Informer Briefing: The EPA won\u2019t pull the plug on its online archive just yet",

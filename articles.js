@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-2026--a-year-in-art-on-the-verge-1798744362",
+    "slug": "auto-2026--a-year-in-art-on-the-verge-1798744362",
+    "title": "Mr. Informer Briefing: 2026: a year in art on The Verge",
+    "category": "AI & Future",
+    "readTime": "2 min read",
+    "date": "December 31, 2026 - 19:12",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech6901/1200/800",
+    "tags": [
+      "AI & Future",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Automation"
+    ],
+    "summary": "A Mr. Informer briefing summarizing The Verge's reporting on 2026: a year in art on The Verge. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "The Verge",
+    "sourceUrl": "https://www.theverge.com/tech/1063368/art-2026-best",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day.</p>\n\n    <div class=\"article-quote-box\">\n      <p>\"We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone [\u2026]\"</p>\n      <cite>\u2014 The Verge</cite>\n    </div>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>2026: a year in art on The Verge</strong> \u2014 a detailed, automation-assisted summary of reporting from The Verge. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>Editorial roundups and retrospective features offer a snapshot of how media organizations process a rapid-fire news cycle dominated by disruptive technologies. In the tech industry, tracking cultural milestones alongside technological shifts helps contextualize public sentiment and corporate evolution. Readers can take away a multifaceted view of a chaotic year defined by hardware milestones, artificial intelligence developments, and unexpected cultural moments.</p>\n\n    <h3>Technical context</h3>\n    <p>The source material touches on a mix of physical and digital technologies, referencing hardware manufacturing through 3D-printed items like a Gadsden snake and 3D-printed guns. It also highlights the persistent cultural and industrial impact of artificial intelligence shake-ups throughout the year. Additionally, consumer tech history and new device iterations are marked by milestones such as Apple&#x27;s 50th anniversary and unconventional hardware like &quot;pervert glasses&quot; and a Trump phone.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>The Verge compiled a retrospective look at the technological and cultural events defining the year 2026.</li>\n      <li>The period has been characterized by significant backlash against data centers and a continuous stream of artificial intelligence developments.</li>\n      <li>Apple reached its 50th anniversary milestone during this eventful year.</li>\n      <li>The publication engaged in creative projects, including collaborating on a 3D-printed Gadsden snake to accompany a story on 3D-printed guns.</li>\n      <li>The editorial team also encountered unusual consumer items, including eating and enjoying a Trump phone.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://www.theverge.com/tech/1063368/art-2026-best\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">The Verge \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-trump-signs-ban-on-prediction-market-gam-1798711022",
     "slug": "auto-trump-signs-ban-on-prediction-market-gam-1798711022",
     "title": "Mr. Informer Briefing: Trump signs ban on prediction market gambling involving war and death",

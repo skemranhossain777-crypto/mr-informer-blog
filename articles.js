@@ -1,5 +1,33 @@
 const ARTICLES_DATA = [
   {
+    "id": "auto-spacs-are-back--and-robot-makers-are-lin-1798854316",
+    "slug": "auto-spacs-are-back--and-robot-makers-are-lin-1798854316",
+    "title": "Mr. Informer Briefing: SPACs are back, and robot makers are lining up to use them",
+    "category": "Tech Pulse",
+    "readTime": "2 min read",
+    "date": "January 02, 2027 - 01:45",
+    "author": {
+      "name": "Mr. Informer",
+      "title": "AI-Assisted Briefing Desk",
+      "avatar": "assets/author_avatar.jpg"
+    },
+    "featured": false,
+    "image": "https://picsum.photos/seed/tech130280/1200/800",
+    "tags": [
+      "Tech Pulse",
+      "Spatial Computing",
+      "Wearables",
+      "AR/VR"
+    ],
+    "summary": "A Mr. Informer briefing summarizing TechCrunch's reporting on SPACs are back, and robot makers are lining up to use them. This article provides an AI-assisted overview of the story's key points, technical context, and why it matters \u2014 with full attribution and a link back to the original source.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+    "claps": 0,
+    "views": "New",
+    "content": "\n    <p class=\"ai-disclosure-badge\">\ud83e\udd16 AI-assisted summary of third-party reporting \u2014 see our <a href=\"/terms/\">AI use policy</a></p>\n\n    <p class=\"article-lead\">Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.</p>\n\n    <h3>What this covers</h3>\n    <p>This is a Mr. Informer briefing on <strong>SPACs are back, and robot makers are lining up to use them</strong> \u2014 a detailed, automation-assisted summary of reporting from TechCrunch. Below you'll find the original reporting summarized in our own words, followed by editorial context on why this matters, technical background, and key takeaways. For full quotes, sourcing, and original detail, read the complete report at the source linked at the bottom of this article.</p>\n\n    <h3>Why this matters</h3>\n    <p>The resurgence of special purpose acquisition companies as a favored route to the public markets highlights shifting financial strategies within the tech industry. As robot makers line up to use this mechanism, it reflects a broader industry trend of high-growth technology sectors seeking alternative paths for public entry. Readers should take away that the financial mechanics behind robotics companies are evolving alongside the technology itself.</p>\n\n    <h3>Technical context</h3>\n    <p>Special purpose acquisition companies, or SPACs, serve as shell corporations designed to raise capital through an initial public offering specifically to merge with a private company, thereby taking it public. For robot makers, utilizing this financial vehicle bypasses the traditional IPO process. The excerpt highlights that these mergers were a favored route to the public markets in 2026 based on the provided report.</p>\n\n    <h3>Key takeaways</h3>\n    <ul class=\"article-takeaways\">\n      <li>SPACs are making a return as a popular financial route for companies entering public markets.</li>\n      <li>Robot makers are actively lining up to use special purpose acquisition companies.</li>\n      <li>Mergers with these shell corporations were noted as a favored path to public markets in 2026.</li>\n      <li>The trend underscores how specialized technology sectors are approaching public fundraising.</li>\n    </ul>\n\n    <p class=\"article-source-note\">Read the full original report at <a href=\"https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TechCrunch \u2192</a></p>\n    ",
+    "comments": []
+  },
+  {
     "id": "auto-how-to-regain-control-of-your-feed-if-yo-1798830710",
     "slug": "auto-how-to-regain-control-of-your-feed-if-yo-1798830710",
     "title": "Mr. Informer Briefing: How to regain control of your feed if you\u2019re sticking with social media",
